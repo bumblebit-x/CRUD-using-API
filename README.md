@@ -1,12 +1,1 @@
-<img width="1920" height="1020" alt="2-post" src="https://github.com/user-attachments/assets/b32afa78-b458-42c3-919f-f5cf89699066" />
-<img width="1920" height="1020" alt="1-get" src="https://github.com/user-attachments/assets/c50131b0-0747-4c61-808f-8368d47b06c7" />
-<img width="717" height="1600" alt="simpan-3" src="https://github.com/user-attachments/assets/0d1b4d2f-c394-4572-8304-25992505b0cc" />
-<img width="717" height="1600" alt="home-pantai-2" src="https://github.com/user-attachments/assets/694f4f71-363b-49fb-bd4a-9587f32daba9" />
-<img width="717" height="1600" alt="home-1" src="https://github.com/user-attachments/assets/8c0d2dd5-69a9-4940-80e6-531102246833" />
-<img width="717" height="1600" alt="Hapus-7" src="https://github.com/user-attachments/assets/04650729-28c3-4b24-8523-59e55fe70f3a" />
-<img width="717" height="1600" alt="favorit-5" src="https://github.com/user-attachments/assets/4f8935f2-def5-4f31-8855-716998059f81" />
-<img width="717" height="1600" alt="edit-6" src="https://github.com/user-attachments/assets/8945a6d1-af1a-4a03-bff6-421018f091f6" />
-<img width="717" height="1600" alt="detail-4" src="https://github.com/user-attachments/assets/56b37210-1426-4f45-a1db-b210fce2f71f" />
-<img width="830" height="513" alt="5-ipconfig" src="https://github.com/user-attachments/assets/28089027-21b9-489b-9168-512665ec020e" />
-<img width="1920" height="1020" alt="4-delete" src="https://github.com/user-attachments/assets/edacc5a4-ac4f-43a7-b83d-feb43fbdb682" />
-<img width="1920" height="1020" alt="3-put" src="https://github.com/user-attachments/assets/e22026aa-d491-4687-8df1-f87b422bac03" />
+
